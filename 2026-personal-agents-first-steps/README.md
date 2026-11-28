@@ -1,23 +1,22 @@
-# OpenClaw and the Agentic OS
+# Personal Agents: First Steps (Agentic OS)
 
-## Where are the slideds?
+## Where are the slides?
 
-The slides are in a JSON format under `slides\slides.json` file.
+The slides are in JSON format under `slides/slides.json`.
 
-You can read the JSON file directly. But if you prefer, you can also visualize them.  
-In this case, you need **Slide Presenter**, a very simply python app that create a local server and render the slides.
+You can read the JSON file directly, or visualize them using **Slide Presenter**, a simple Python app that creates a local server and renders the slides.
 
-Download  at https://github.com/rainbowbreeze/slide-presenter  
+Download at https://github.com/rainbowbreeze/slide-presenter
 
-In the Slider Presenter directory, launch the deck using
+In the Slide Presenter directory, launch the deck using:
 ```bash
-python src/app.py --slides-dir <root_for_talks_and_demoes>/2026-openclaw/slides
+python src/app.py --slides-dir <root_for_talks_and_demoes>/2026-personal-agents-first-steps/slides
 ```
 
 And then open the browser at http://127.0.0.1:5000/
 
 
-## Links to open alongsite the slides
+## Links to open alongside the slides
 
 ### Demo links
 - Discord server with different agents, one per personality
@@ -65,7 +64,7 @@ And then open the browser at http://127.0.0.1:5000/
   - Discord
     - Channel with the interactions
       - Daily report from emails
-- Samantah - Productivity agent
+- Samantha - Productivity agent
   - Visual Studio files
     - IDENTITY.md
     - USER.md
@@ -79,17 +78,16 @@ And then open the browser at http://127.0.0.1:5000/
     - Channels with the reports
 
 
-
 ### Closing links
 
-- OpenClaw core concepts
+- Agent harness core concepts
   - OpenClaw documentation: https://docs.openclaw.ai/
   - Identity of an agent: https://docs.openclaw.ai/concepts/agent-workspace
   - How a prompt is built (1/2): https://docs.openclaw.ai/concepts/system-prompt
   - How a prompt is built (2/2): https://docs.openclaw.ai/reference/token-use#token-use-and-costs
   - Download OpenClaw documentation: https://context7.com/openclaw/openclaw
 
-- Agents personas
+- Agent personas
   - https://github.com/msitarzewski/agency-agents
 
 - Skills
@@ -97,20 +95,20 @@ And then open the browser at http://127.0.0.1:5000/
 
 - Mission control
   - https://github.com/builderz-labs/mission-control
-  - Mission Control dashboard for your OpenClaw agents. Assign tasks, monitor progress, review deliverables, and coordinate your AI team — all from one place. https://agentcenter.cloud/
+  - Mission Control dashboard for your agents. Assign tasks, monitor progress, review deliverables, and coordinate your AI team — all from one place: https://agentcenter.cloud/
 
-- Future of AgenticOS
-  - Hire specialist for Marketing, Sales, Support, and more — one per domain. https://octoclaw.ai/
+- Future of Agentic OS
+  - Hire specialists for Marketing, Sales, Support, and more — one per domain: https://octoclaw.ai/
 
 - Creators
+  - https://www.youtube.com/@NetworkChuck
+  - https://www.youtube.com/@GregIsenberg
+  - https://www.youtube.com/@TechWithTim/search?query=openclaw
   - https://www.youtube.com/@Clearmud/videos
   - https://www.youtube.com/@matthew_berman/search?query=openclaw
-  - https://www.youtube.com/@TechWithTim/search?query=openclaw
 
 - Misc installing tutorial
   - https://www.youtube.com/watch?v=fd4k16REDOU
 
 
-
-
-All the content of the slide deck is under Creative Common Licence
+All the content of the slide deck is under Creative Commons Licence.
