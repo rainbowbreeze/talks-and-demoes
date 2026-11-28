@@ -501,10 +501,10 @@
         "bullets": [
           "**web_search**: Search the web to discover relevant pages and information",
           "**web_extract**: Extract clean, structured content from web pages",
-          "**browser_use**: Interactive browser automation (also used when `web_search` and `web_extract` are unavailable)",
+          "**browser_exec**: Interactive browser automation (also used when `web_search` and `web_extract` are unavailable)",
           "**`curl`**: If none of these tools are available, the agent falls back to a simple `curl`"
         ],
-        "speaker_notes": "Hermes gives us a **three-tier tool stack** for the web: **web_search** to find pages, **web_extract** to pull clean text, and **browser_use** to drive a real interactive browser. If none are configured, it falls back to **good old curl**."
+        "speaker_notes": "Hermes gives us a **three-tier tool stack** for the web: **web_search** to find pages, **web_extract** to pull clean text, and **browser_exec** to drive a real interactive browser. If none are configured, it falls back to **good old curl**."
       }
     },
     {
@@ -541,16 +541,16 @@
     {
       "template": "content_simple",
       "data": {
-        "title": "`browser_use` options",
+        "title": "`browser_exec` options",
         "sentence": "It gives Hermes a real browser to interact with the web",
         "bullets": [
-          "`browser_navigate`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_scroll`, etc",
+          "`browser_exec` to control the browser",
           "Local: Local Chromium via CDP via /browser connect, Camoufox, Lightpanda, Any browser installed on the machine running Hermes via computer use",
           "Cloud: Browserbase, Browser Use, Firecrawl with built-in scraping",
           "Headless or headed mode for local browser",
           "Can use persistent user profiles"
         ],
-        "speaker_notes": "For phase three, **browser_use** gives Hermes a **real browser**—navigate, snapshot, click, type, scroll. It runs **locally or in the cloud**, headless or headed, and supports **persistent user profiles** to stay logged in. For the browser backend, you choose **cloud vs. local**. **Cloud browsers** (Browserbase, Browser Use) handle **stealth, CAPTCHAs, and proxies** for you—effortless, but **paid**. **Local browsers** (Chromium CDP, **Camoufox**, Lightpanda) are **free and keep profiles local**, though you **pay in RAM**."
+        "speaker_notes": "For phase three, **browser_exec** gives Hermes a **real browser**—navigate, snapshot, click, type, scroll. It runs **locally or in the cloud**, headless or headed, and supports **persistent user profiles** to stay logged in. For the browser backend, you choose **cloud vs. local**. **Cloud browsers** (Browserbase, Browser Use) handle **stealth, CAPTCHAs, and proxies** for you—effortless, but **paid**. **Local browsers** (Chromium CDP, **Camoufox**, Lightpanda) are **free and keep profiles local**, though you **pay in RAM**."
       }
     },
     {
@@ -719,7 +719,7 @@
     {
       "template": "content_simple",
       "data": {
-        "title": "My choice: `browser_use` with Camofox",
+        "title": "My choice: `browser_exec` with Camofox",
         "bullets": [
           "Powered by Camoufox: an open source anti-detect browser, based on Firefox",
           "Thanks to fingerprint injection & rotation, it can bypass strict anti-bot systems like Cloudflare, Akamai, or DataDome",
@@ -758,6 +758,17 @@
           "    shm_size: \"2g\""
         ],
         "speaker_notes": "In the **Camofox Docker Compose**, notice **port 9377 for the API** and **port 6080 for noVNC**—so if a site needs a **manual login or 2FA**, you just open your browser, click it yourself, and let the agent continue."
+      }
+    },
+    {
+      "template": "title_and_code",
+      "data": {
+        "title": "Camofox: Install Hermes plugin",
+        "language": "bash",
+        "code": [
+          "hermes plugins install camofox"
+        ],
+        "speaker_notes": "Since November 2026, Camofox moved to an Hermes plugin. Install it an configure it"
       }
     },
     {
