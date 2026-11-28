@@ -1143,13 +1143,19 @@
           "Different services offered by Nous Portal (_Models access, BrowserUse, Firecrawl, Perplexity search, etc_)",
           "No configuration required",
           "https://portal.nousresearch.com/r/rainbowbreeze",
-          "$15 off for your first paid month",
-          "",
-          "🙏, 🫶, 💛, and QUESTIONS?"
+          "$15 off for your first paid month"
         ],
         "image_uri": "thank_you_and_questions_02.jpg",
         "image_position": "right",
         "speaker_notes": "If you want to try **Hermes** without self-hosting the heavy pieces on day one, **Nous Portal** offers hosted models, BrowserUse, Firecrawl, and Perplexity with **zero config**. Grab my **referral link for $15 off** your first month. **Thank you so much**, yellow love to everyone, and **let's open it up for questions**!"
+      }
+    },
+    {
+      "template": "title_and_image",
+      "data": {
+        "title": "🙏, 🫶, 💛, and QUESTIONS",
+        "image_uri": "qrcode_presentation.png",
+        "speaker_notes": "r**Thank you so much**, yellow love to everyone, and **let's open it up for questions**!"
       }
     }
   ]
