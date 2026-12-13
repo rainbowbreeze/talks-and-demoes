@@ -171,18 +171,43 @@
       }
     },
     {
-      "template": "content_simple",
+      "template": "title_and_image",
       "data": {
-        "title": "The Paradigm Shift",
-        "bullets": [
-          "\"Simple\" chat applications",
-          "Reasoning, more advanced LLMs, RAG, sub-agents, etc",
-          "Tools, MCP, AgentSkill -> Harness -> Agentic Workflows",
-          "🦞 OpenClaw",
-          "Personal AI Agents",
-          "Agentic OS"
-        ],
-        "speaker_notes": "And Personal AI Agents are paving the way for the Agentic OS. The Agentic OS is a software layer that manages and coordinates autonomous AI agents to do tasks for you, rather than offering applications to interact with to the job done.\nA traditional operating system takes instructions. An AI operating system takes objectives.\nIt enables AI to plan, take action, and execute complex workflows independently—such as sending emails or scheduling tasks—by interacting with software, files, and tools on the user's behalf."
+        "title": "OpenAI Dots",
+        "image_uri": "openai_dots.webp",
+        "speaker_notes": "We see it with **OpenAI Dots**, exploring new ways to coordinate autonomous tasks and personas."
+      }
+    },
+    {
+      "template": "title_and_image",
+      "data": {
+        "title": "Meta Muse",
+        "image_uri": "meta_muse.jpg",
+        "speaker_notes": "We see it with **Meta Muse** and their push into specialized AI companions."
+      }
+    },
+    {
+      "template": "title_and_image",
+      "data": {
+        "title": "xAI Grok Bot",
+        "image_uri": "xai_grok_bot.webp",
+        "speaker_notes": "We see it with **xAI's Grok Bot** integrations."
+      }
+    },
+    {
+      "template": "title_and_image",
+      "data": {
+        "title": "Google Gemini Spark",
+        "image_uri": "google_gemini_spark.png",
+        "speaker_notes": "We see it with **Google Gemini Spark**."
+      }
+    },
+    {
+      "template": "title_and_image",
+      "data": {
+        "title": "Claude Duet",
+        "image_uri": "claude_duet.jpg",
+        "speaker_notes": "And we see it with **Claude Duet**. Everyone is building richer agent ecosystems."
       }
     },
     {
@@ -249,9 +274,9 @@
           "Tools: Typed functions for taking action",
           "Skills: Markdown SOPs (Standard Operative Procedures) for step-by-step processes, in AgentSkill format",
           "Plugins: Bundle new tools and skills to solve a specific goal",
-          "MCP client: OpenClaw can act as MCP client to multiple MCP servers"
+          "MCP client: Hermes can act as MCP client to multiple MCP servers"
         ],
-        "speaker_notes": "OpenClaw interacts with the world using three primary layers: Tools, Skills, and Plugins. Tools are the typed functions the agent invokes to take action. Skills are Markdown files injected into the system prompt that act as SOPs (Standard Operative Procedures). They are defined using the AgentSkill standard. Finally, plugins are packages published by the community."
+        "speaker_notes": "Hermes interacts with the world using three primary layers: Tools, Skills, and Plugins. Tools are the typed functions the agent invokes to take action. Skills are Markdown files injected into the system prompt that act as SOPs (Standard Operative Procedures). They are defined using the AgentSkill standard. Finally, plugins are packages published by the community."
       }
     },
     {
