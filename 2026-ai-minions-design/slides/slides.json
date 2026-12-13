@@ -280,6 +280,13 @@
     {
       "template": "image_full_screen",
       "data": {
+        "image_uri": "hermes_desktop_web.png",
+        "speaker_notes": "And this is the built-in **web desktop app** for that same single agent, where you can **browse sessions, memories, and settings** from a browser."
+      }
+    },
+    {
+      "template": "image_full_screen",
+      "data": {
         "image_uri": "telegram_chat_single.png",
         "speaker_notes": "On **Telegram**, you can start with **direct messages** to your bot. It works, but everything lands in **one endless stream**."
       }
@@ -391,31 +398,31 @@
     {
       "template": "content_simple",
       "data": {
-        "title": "Guiding principle: Context and Privacy",
-        "sentence": "Decide how to organize agents based on context and privacy boundaries",
+        "title": "Guiding principle: Context",
+        "sentence": "Decide how to organize agents based on context",
         "bullets": [
           "Agents as personas: no one-size-fits-all approach, but tailored to the work the agent manages",
-          "Separate agents based on access to conversations and memories",
-          "Prevent context leakage between personal, family, and other agents",
-          "Each agent should only access data it is safe to expose in its channels",
+          "Segment context and responsibility instead of keeping everything unified",
+          "The conversation with my personal agents will never spill to the family agent",
           "Within the same agent, keep a session per concept, to facilitate context management"
         ],
-        "speaker_notes": "Here the guiding principle is **context and privacy boundaries**. Stop thinking about **one giant super-agent**. Instead, think of **agents as specialized personas**. Ask yourself: **who will talk to this agent**, and **what memories can it access?** You don't want **private journal notes leaking** into a family group chat. And even inside a single agent, keep **one session per topic** so the context stays clean."
+        "speaker_notes": "So, what did I choose? **Segmentation over simplicity**. I run **separate Docker containers** for different areas of my life. First, for **privacy and blast radius**: personal chats **never leak into the family bot**. Second, **reliability**: if I break one agent testing a **bleeding-edge feature**, the family bot and others **keep running smoothly**."
       }
     },
     {
       "template": "content_simple",
       "data": {
-        "title": "My setup: Segmentation over simplicity",
+        "title": "Guiding principle: Context and Privacy",
+        "sentence": "Decide how to organize agents based on context and privacy boundaries",
         "bullets": [
-          "Segment context and responsibility instead of keeping everything unified",
-          "Multiple agents, one per role. Profiles only if privacy is not a problem",
+          "Separate agents based on access to conversations and memories",
+          "Multiple agents, one per role. Profiles only if context leakage is not a problem",
+          "Each agent should only access data it is safe to expose in its channels",
           "If an agent goes off the rails, the blast radius is contained within its own gateway",
-          "The conversation with my personal agents will never spill to the family agent",
           "Putting a system offline doesn't stop the others",
           "Testing cutting-edge features vs stability of workflows"
         ],
-        "speaker_notes": "So, what did I choose? **Segmentation over simplicity**. I run **separate Docker containers** for different areas of my life. First, for **privacy and blast radius**: personal chats **never leak into the family bot**. Second, **reliability**: if I break one agent testing a **bleeding-edge feature**, the family bot and others **keep running smoothly**."
+        "speaker_notes": "Here the guiding principle is **context and privacy boundaries**. Stop thinking about **one giant super-agent**. Instead, think of **agents as specialized personas**. Ask yourself: **who will talk to this agent**, and **what memories can it access?** You don't want **private journal notes leaking** into a family group chat. And even inside a single agent, keep **one session per topic** so the context stays clean."
       }
     },
     {
